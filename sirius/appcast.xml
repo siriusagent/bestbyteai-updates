@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Sirius</title>
         <item>
-            <title>0.1.8.26</title>
-            <pubDate>Sun, 29 Nov 2026 17:48:43 -0500</pubDate>
-            <sparkle:version>267</sparkle:version>
-            <sparkle:shortVersionString>0.1.8.26</sparkle:shortVersionString>
+            <title>0.1.8.27</title>
+            <pubDate>Sun, 29 Nov 2026 19:49:45 -0500</pubDate>
+            <sparkle:version>270</sparkle:version>
+            <sparkle:shortVersionString>0.1.8.27</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink sparkle:edSignature="z5gvjQ+JtkxF30HSL4rnSx5GVsYUXNDPJTMgC+xJqRBs97ipJwD8cmTRNmMfC5zoRGMXOf7VjM7VE8dtNbmpBw==" sparkle:length="794">https://updates.bestbyteai.com/sirius/Sirius.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/siriusagent/siriusagent/releases/download/v0.1.8.26/Sirius.dmg" length="175547944" type="application/octet-stream" sparkle:edSignature="y6AHxFHeLNxf8StqbUxxefHjMbr/4mua0T9+XNEWR6tvoTibLsJovOGPw/zxl597KXCg2RuQMQusnQ40jqQFDQ=="></enclosure>
-        <sirius:coreRuntimeVersion>0.1.8.26</sirius:coreRuntimeVersion><sirius:coreRuntimeManifestURL>https://updates.bestbyteai.com/sirius/runtime/core-runtime-v2.json</sirius:coreRuntimeManifestURL><sirius:coreRuntimeSignatureURL>https://updates.bestbyteai.com/sirius/runtime/core-runtime-v2.json.sig</sirius:coreRuntimeSignatureURL><sirius:coreRuntimeArchiveSHA256>adc80b028873263a5b1651f95c536d0d51677b647f84840ff4eb80517d6420ca</sirius:coreRuntimeArchiveSHA256></item>
+            <sparkle:releaseNotesLink sparkle:edSignature="vpj0urigMh0pBynGJNi8PHH+h+B4868+KEcj5kCTbVn8b0ELZyr6paLoh7lsY67mnrEVP3UjRcCE8eqTm901Dw==" sparkle:length="722">https://updates.bestbyteai.com/sirius/Sirius.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/siriusagent/siriusagent/releases/download/v0.1.8.27/Sirius.dmg" length="175671614" type="application/octet-stream" sparkle:edSignature="NOBlNUtaaMQuOV4waWgPyHHX8iQH7XvHklC4MbgrokexGcXTLFDMOktdZvapmP86OR8JQeIkQp4cH1oHJlX2DQ=="></enclosure>
+        <sirius:coreRuntimeVersion>0.1.8.27</sirius:coreRuntimeVersion><sirius:coreRuntimeManifestURL>https://updates.bestbyteai.com/sirius/runtime/core-runtime-v2.json</sirius:coreRuntimeManifestURL><sirius:coreRuntimeSignatureURL>https://updates.bestbyteai.com/sirius/runtime/core-runtime-v2.json.sig</sirius:coreRuntimeSignatureURL><sirius:coreRuntimeArchiveSHA256>0b2a9b8933cb4e51d3c7a01d989646643e3450a3dc7fbc63de5eb7b59191ae0b</sirius:coreRuntimeArchiveSHA256></item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vQf1f4Ug1BBohzgIUZIWFL0xR6jnhCmeXlzjPbP+1GyjcOfiL+xz88faEnPGpC/KN+gNyFOCYbcFAKck14+eDA==
+edSignature: klA4CECxfo8AWDRAWC6RdKf6CC90ZogQKG6B25CX8jU/sitqNf0NqDS8IrSk+C9wgTCfANMD5ztrE+YtbCRUDw==
 length: 1910
 -->
