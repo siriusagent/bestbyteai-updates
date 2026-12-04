@@ -1,8 +1,7 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# Sirius 0.1.8.34
+# Sirius 0.1.8.35
 
-- Channel Pass has a redesigned approval page with the request details, matching code, and passkey action together. After a Messages review, use Safari’s Messages back control or tap Sirius’s reply to return to the conversation.
-- Connected apps such as SiriusMsg share the approval checks used by Sirius channels. Approval links and request details are limited to eligible private conversations.
-- Denying a Channel Pass request stops the action and closes that request in Sirius.
+- Sirius can find and click controls in web editors that embed a same-site frame inside a closed shadow root. This fixes missing menus and unusable artboard clicks in Boxy SVG and other editors built the same way.
+- Browser paste follows the focused editor frame, including when that frame sits behind a shadow root.
