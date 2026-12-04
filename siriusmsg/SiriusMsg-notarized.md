@@ -1,11 +1,11 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# SiriusMsg 0.2.0 (build 29)
+# SiriusMsg 0.2.0 (build 30)
 
-[Download the branded SiriusMsg installer](https://github.com/siriusagent/siriusmsg/releases/download/v0.2.0-build.29/SiriusMsg-0.2.0-build.29-installer.zip), extract the ZIP, open the DMG, then drag SiriusMsg to Applications.
+[Download the branded SiriusMsg installer](https://github.com/siriusagent/siriusmsg/releases/download/v0.2.0-build.30/SiriusMsg-0.2.0-build.30-installer.zip), extract the ZIP, open the DMG, then drag SiriusMsg to Applications.
 
-- When Sirius temporarily stops responding during a turn, SiriusMsg reconnects and checks the saved result for that same turn. If the reply is ready, SiriusMsg can deliver it without starting the turn again.
-- If SiriusMsg still cannot verify the turn, Needs review identifies the step that failed. Unconfirmed Messages sends still require review.
+- Sirius Channel Pass requests in private Messages conversations include the action summary, verification code, expiry, and review link. Sirius verifies the decision and sends the outcome back to the same conversation.
+- Group conversations get a generic prompt to open Sirius for review. SiriusMsg reports confirmed notice delivery after a read-only Messages Store match.
 
-This is an alpha release. Sirius connections require approval in Sirius.
+This is an alpha release. Channel Pass requires a compatible Sirius build and a Connected Apps grant that allows private approval links.

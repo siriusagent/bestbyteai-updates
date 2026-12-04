@@ -5,16 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>SiriusMsg</title>
         <item>
             <title>0.2.0</title>
-            <pubDate>Wed, 25 Nov 2026 17:31:14 -0500</pubDate>
-            <sparkle:version>29</sparkle:version>
+            <pubDate>Fri, 04 Dec 2026 10:31:29 -0500</pubDate>
+            <sparkle:version>30</sparkle:version>
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink sparkle:edSignature="G3SNKkGa1Qz7nRDxMn49R4XqIsSA4egV2xcUPTR+b6o+kmPLjfX1uPQkGOhzMnBGMV1lWGauO93I33UcZWvyDg==" sparkle:length="915">https://updates.bestbyteai.com/siriusmsg/SiriusMsg-0.2.0-build.29.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/siriusagent/siriusmsg/releases/download/v0.2.0-build.29/SiriusMsg-0.2.0-build.29.dmg" length="64638006" type="application/octet-stream" sparkle:edSignature="+C/ymHDMp0kPcUjiG8sHCPNJ9YbJqj2HP8ek1FP/rU+IOUskW8LbTzLyvfV1ieO8l9U2u05qdChXJBflAjvhCw=="></enclosure>
+            <sparkle:releaseNotesLink sparkle:edSignature="7nalSE5Mf17P7u3N0rV8SrRGwpLMI8ZD6/l2kLYoi7Wb/BqE/L1nnkNRSK3e1r32nPxToKu1hkZB/mRrUAQfAA==" sparkle:length="1004">https://updates.bestbyteai.com/siriusmsg/SiriusMsg-0.2.0-build.30.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/siriusagent/siriusmsg/releases/download/v0.2.0-build.30/SiriusMsg-0.2.0-build.30.dmg" length="64641347" type="application/octet-stream" sparkle:edSignature="rvTMOrYLNXWKmTP8eMyhJ2PD/Df05k0PZkAETpnTQ6dE8j7LUyrsvyrkI/WcECouTkSRlVkvqaHMzKZUTu/5Ag=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JgeYkGHq6RlNlbOwQZ/vn5uUyCSn1egrgsUoWVmfSxozRe0SuQILV8fsLU7hzYPQd9Loqf49/I0OBcXzgssDCw==
-length: 1412
+edSignature: 87DGecd8Mtmpsf5ogs6Q7C1j96S79vVLFzzQA3mOG8rPmt14eBZZ2dQWkIauS+dZflpIisVKylai5T/WGv+JAg==
+length: 1413
 -->
