@@ -1,10 +1,10 @@
 {
-  "archiveSHA256": "9c88e5f64b54855fdacf730d0296f759c602f62f811f45a3f3ded60da50d23a8",
-  "archiveURL": "https://updates.bestbyteai.com/sirius/runtime/core-runtime-0.1.8.37.zip",
-  "compatibleAppBuildVersion": "287",
-  "compatibleAppShortVersion": "0.1.8.37",
+  "archiveSHA256": "91d0a30ce13cff6301800f32b2950345b240f3c6d4061ea7fda914a4341f66a3",
+  "archiveURL": "https://updates.bestbyteai.com/sirius/runtime/core-runtime-0.1.8.38.zip",
+  "compatibleAppBuildVersion": "288",
+  "compatibleAppShortVersion": "0.1.8.38",
   "componentID": "core-runtime",
-  "runtimeInputSHA256": "5c7110d8df994e03798346673102ae634d294205f926680b53eeefc3455c6bd2",
+  "runtimeInputSHA256": "fec4512c3ba9faef9d4fd8c38f115b38ec48f7c96c9b3a906e7c9f366ab92dcf",
   "schemaVersion": 2,
-  "version": "0.1.8.37"
+  "version": "0.1.8.38"
 }
