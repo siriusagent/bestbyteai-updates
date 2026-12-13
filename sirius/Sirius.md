@@ -1,27 +1,23 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# Sirius 0.1.8.39
+# Sirius 0.1.8.40
 
-## Chats and projects
+## Notifications
 
-- Read saved chats while Sirius starts up. Switching quickly between conversations keeps the most recent selection.
-- Click the sliders beside **Chats** or **Projects** to preview which chats would be archived after 7, 30 or 90 days. Both rules start off. Open chats, drafts and unread replies stay visible. Turning a rule off brings back the chats it archived. Nothing is deleted.
-- Right-click a folder and choose **Project options** to set its own schedule. Each project keeps its five newest chats visible. You can also archive a whole project and restore it from **Archived projects**.
-- Use the arrow beside a project to show or hide its chats without changing workspaces. Fixed hangs when expanding folders or applying archive settings.
+- Find problems first in **Needs attention**. Running work and recent results have their own sections.
+- Each chat now has one row for replies. Click it to jump to the newest unread reply, or the latest reply if you’re caught up. Expand groups of task results separately.
+- Hover over a chat or use Tab to mark its replies read or dismiss them together. New arrivals stay unread.
+- **Clear read** removes read results from Recent. They also leave the list after seven days. Your conversations and tasks stay intact.
 
-## Browser
+## Sidebar
 
-- Reopen a recently closed tab with **Shift-Command-T** or **History → Reopen Closed Tab**, even after closing the last tab. Back and Forward can revisit eligible pages.
-- Type a local server address with a port directly in the browser or Workspace Start. Choose Google, DuckDuckGo, Bing, Brave Search, or a custom search URL in Settings → Tools → Browser.
-- Open HTML, XHTML, PDF, PNG and SVG files from Finder. A file selection opens as tabs in one detached browser window.
-- Manage bookmark folders, import bookmarks from discovered profiles or supported files, and export the collection as HTML. Import previews show the destination, new and already imported bookmarks, and skipped entries.
-- Recognize saved sites by their icons, search all folders, and undo a deletion in Manage Bookmarks. Folder pickers show the full path.
-- Private tabs stay out of saved workspaces. Reopen Closed Tab and Handoff skip more links containing credentials.
-- Automate regular browser windows, tabs, and bookmarks with AppleScript. Continue eligible web pages between Sirius and a nearby Apple device using Handoff.
+- A small dot on the bell replaces the large counter. Hover over the bell for the count.
+- Use the chevrons below chats, projects, search results and archived chats to show more in place.
 
-## Models and reliability
+## Reliability
 
-- Refresh the model list in **Network & Providers** to choose GPT-6.3 Astra when your OpenAI or ChatGPT account offers it.
-- Browser and memory tools reconnect when a session worker restarts. Failed startup attempts now clean up their workers.
-- Reopening an image preview in chat checks whether the local file changed or was removed.
+- Fixed a rare mix-up between browser tabs from different remote chats. If a previously saved tab reference expires, list the tabs again.
+- Opening or closing the sidebar or a workspace panel keeps your place in long chats, including when a plan is expanded.
+- Fixed a race where a terminal command could start after you closed the session while the terminal was opening.
+- Fixed a case where a helper process could keep running after its worker quit unexpectedly.
