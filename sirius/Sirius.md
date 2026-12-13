@@ -1,23 +1,17 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# Sirius 0.1.8.40
+# Sirius 0.1.8.41
 
-## Notifications
+## Find an answer inside Sirius
 
-- Find problems first in **Needs attention**. Running work and recent results have their own sections.
-- Each chat now has one row for replies. Click it to jump to the newest unread reply, or the latest reply if you’re caught up. Expand groups of task results separately.
-- Hover over a chat or use Tab to mark its replies read or dismiss them together. New arrivals stay unread.
-- **Clear read** removes read results from Recent. They also leave the list after seven days. Your conversations and tasks stay intact.
+Open **Settings → Help** or **Help → Sirius Help**. Both now open the same guide, with 26 step-by-step articles you can read offline.
 
-## Sidebar
+- Search for what went wrong, like “missing file” or “timed out.” See a short answer in the results, then open it to jump straight to the steps.
+- Try a real task with your own files. Copy an example to compare two quotes, reconcile a list or draft a reply. Each walkthrough tells you what to check before you use the result.
+- Learn when to ask for a plan, how to steer work that's underway and how to check what finished before retrying a stalled task.
+- Use **Find a setting** to locate account, voice and permission controls. Follow the sign-in guide to choose when Sirius can use a saved login.
 
-- A small dot on the bell replaces the large counter. Hover over the bell for the count.
-- Use the chevrons below chats, projects, search results and archived chats to show more in place.
+## Open a channel conversation from a notification
 
-## Reliability
-
-- Fixed a rare mix-up between browser tabs from different remote chats. If a previously saved tab reference expires, list the tabs again.
-- Opening or closing the sidebar or a workspace panel keeps your place in long chats, including when a plan is expanded.
-- Fixed a race where a terminal command could start after you closed the session while the terminal was opening.
-- Fixed a case where a helper process could keep running after its worker quit unexpectedly.
+Opening a channel update from the bell now loads the Channels sidebar even on your first visit. You can read the conversation while Sirius checks where a reply would go. The message field distinguishes a check in progress from a destination that's unavailable.
