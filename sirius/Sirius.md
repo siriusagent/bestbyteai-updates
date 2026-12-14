@@ -1,17 +1,18 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# Sirius 0.1.8.41
+# Sirius 0.1.8.42
 
-## Find an answer inside Sirius
+## Pick up where you left off
 
-Open **Settings → Help** or **Help → Sirius Help**. Both now open the same guide, with 26 step-by-step articles you can read offline.
+When Sirius shortens a long chat, it keeps your latest request separate from the summary. An old task can no longer take its place just because it came first. If Sirius needs to recover instructions before changing something, an unrelated search result won’t clear that check.
 
-- Search for what went wrong, like “missing file” or “timed out.” See a short answer in the results, then open it to jump straight to the steps.
-- Try a real task with your own files. Copy an example to compare two quotes, reconcile a list or draft a reply. Each walkthrough tells you what to check before you use the result.
-- Learn when to ask for a plan, how to steer work that's underway and how to check what finished before retrying a stalled task.
-- Use **Find a setting** to locate account, voice and permission controls. Follow the sign-in guide to choose when Sirius can use a saved login.
+For help switching between tasks in a saved chat, turn on **Settings → Context & Memory → Memory → Task tracking**. Try “Back to the workshop agenda. Use Friday’s draft and keep the budget private.” Sirius can follow corrections across interruptions and restarts. If the task or destination is unclear, it may ask you to clarify before making changes.
 
-## Open a channel conversation from a notification
+Task tracking is off by default. It sends your message and selected earlier requests to OpenAI Decisions or Jev by TypeSafe using a dedicated API key. Charges may apply. Temporary Chat skips these checks. Your permission settings still control actions.
 
-Opening a channel update from the bell now loads the Channels sidebar even on your first visit. You can read the conversation while Sirius checks where a reply would go. The message field distinguishes a check in progress from a destination that's unavailable.
+## See what’s using space in a chat
+
+Open **Activity → Context** to see how much room the conversation, summaries, instructions and tools take up. **Session total** counts tokens across the whole chat, so it can keep growing when a summary frees up space.
+
+File icons and available site icons make outputs and links easier to spot. Hold the pointer over a long filename or changed path to read the rest.
