@@ -1,18 +1,21 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# Sirius 0.1.8.42
+# Sirius 0.1.8.43
 
-## Pick up where you left off
+## Keep working in long chats
 
-When Sirius shortens a long chat, it keeps your latest request separate from the summary. An old task can no longer take its place just because it came first. If Sirius needs to recover instructions before changing something, an unrelated search result won’t clear that check.
+Sirius could stop a valid action with “The current request does not identify a verified destination” after shortening or reopening a chat. This could prevent a clarifying question, a Goal update, a browser action, or a shell command from running.
 
-For help switching between tasks in a saved chat, turn on **Settings → Context & Memory → Memory → Task tracking**. Try “Back to the workshop agenda. Use Friday’s draft and keep the budget private.” Sirius can follow corrections across interruptions and restarts. If the task or destination is unclear, it may ask you to clarify before making changes.
+Chat summaries and optional task tracking now supply context only. They can no longer block tools, force a history search, or discard a reply. Your permission settings and each tool’s own checks still apply.
 
-Task tracking is off by default. It sends your message and selected earlier requests to OpenAI Decisions or Jev by TypeSafe using a dedicated API key. Charges may apply. Temporary Chat skips these checks. Your permission settings still control actions.
+## Recover from browser and terminal errors
 
-## See what’s using space in a chat
+- A browser wait that runs out of time shows which condition was still pending and keeps the last available observation.
+- When a control is missing or a reference has expired, Sirius gets more specific instructions for finding the right field or button.
+- Sign-in supports ordinary forms with an unchecked optional checkbox. For two-step sign-ins, start on the account screen. Private steps stay in your hands.
+- Terminal errors explain when a different version of `stat` on your Mac interpreted a format as a filename.
 
-Open **Activity → Context** to see how much room the conversation, summaries, instructions and tools take up. **Session total** counts tokens across the whole chat, so it can keep growing when a summary frees up space.
+## Optional command-line tool
 
-File icons and available site icons make outputs and links easier to spot. Hold the pointer over a long filename or changed path to read the rest.
+You can now install the standalone Sirius CLI from **Settings → Components**. It has its own release schedule.
