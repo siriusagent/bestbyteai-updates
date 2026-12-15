@@ -1,21 +1,28 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# Sirius 0.1.8.43
+# Sirius 0.1.8.44
 
-## Keep working in long chats
+## Keep the sidebar tidy without losing chats
 
-Sirius could stop a valid action with “The current request does not identify a verified destination” after shortening or reopening a chat. This could prevent a clarifying question, a Goal update, a browser action, or a shell command from running.
+- **Chats** and **Projects** have separate auto-archive settings. Choose 7, 30 or 90 days for each, with exceptions for individual projects.
+- Open chats, unread replies and chats marked **Draft** stay visible. Empty drafts and mode changes alone no longer prevent archiving.
+- The interval now applies even to a project’s five newest chats. When the last chat is archived, the folder moves to **Archived projects**. Start or restore a chat to bring it back. New folders stay visible.
 
-Chat summaries and optional task tracking now supply context only. They can no longer block tools, force a history search, or discard a reply. Your permission settings and each tool’s own checks still apply.
+Archiving keeps your history and files. In **Chat options → Archived**, right-click a chat and choose **Unarchive** to keep it visible for another full interval. Turning auto-archive **Off** restores only automatically archived chats.
 
-## Recover from browser and terminal errors
+## Generate strong passwords in Sirius Browser
 
-- A browser wait that runs out of time shows which condition was still pending and keeps the last available observation.
-- When a control is missing or a reference has expired, Sirius gets more specific instructions for finding the right field or button.
-- Sign-in supports ordinary forms with an unchecked optional checkbox. For two-step sign-ins, start on the account screen. Private steps stay in your hands.
-- Terminal errors explain when a different version of `stat` on your Mac interpreted a format as a filename.
+Choose **Use Strong Password** in a new password field or from the toolbar key. Sirius fills the new password and confirmation fields with an Apple-generated password and leaves your current password untouched. If the site rejects it, choose **Generate Another**.
 
-## Optional command-line tool
+Once the site accepts it, choose **Save in Sirius…** or **Copy & Open Apple Passwords…**. In Apple Passwords, paste it into the matching login and save before closing the tab.
 
-You can now install the standalone Sirius CLI from **Settings → Components**. It has its own release schedule.
+## Faster Markdown and more accurate links
+
+SiriusMarkdown 0.7.29 speeds up parsing for long multilingual passages, documents with many short paragraphs and text with lots of links or formatting. When a reply streams in, punctuation after a web address stays visible. You can select and copy it separately from the link.
+
+The academic paper writer’s diagram instructions now use SiriusMarkdown Browser 0.2.21 and point to the correct folder after extraction.
+
+## Safer data conversion
+
+SwiftPython 0.7.1 prevents silent data loss when distinct dictionary keys or set entries become identical during conversion. Sirius now gets an explicit error and can keep using a healthy worker for the next request.
