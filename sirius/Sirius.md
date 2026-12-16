@@ -1,28 +1,21 @@
 <!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
 -->
-# Sirius 0.1.8.44
+# Sirius 0.1.8.45
 
-## Keep the sidebar tidy without losing chats
+## Keep working after a tool hiccup
 
-- **Chats** and **Projects** have separate auto-archive settings. Choose 7, 30 or 90 days for each, with exceptions for individual projects.
-- Open chats, unread replies and chats marked **Draft** stay visible. Empty drafts and mode changes alone no longer prevent archiving.
-- The interval now applies even to a project’s five newest chats. When the last chat is archived, the folder moves to **Archived projects**. Start or restore a chat to bring it back. New folders stay visible.
+Sirius can correct an ambiguous request before it runs and continue from the steps that already succeeded. If an action may have gone through, Sirius checks the outcome before trying it again. When the outcome is still uncertain, the chat says so, even after you reopen it.
 
-Archiving keeps your history and files. In **Chat options → Archived**, right-click a chat and choose **Unarchive** to keep it visible for another full interval. Turning auto-archive **Off** restores only automatically archived chats.
+This update also protects records that could otherwise merge when data moves between tools, the app and saved conversations.
 
-## Generate strong passwords in Sirius Browser
+## Select text and drag items more reliably
 
-Choose **Use Strong Password** in a new password field or from the toolbar key. Sirius fills the new password and confirmation fields with an Apple-generated password and leaves your current password untouched. If the site rejects it, choose **Generate Another**.
+- Copying part of a reply is more precise while the reply is still arriving, after scrolling and when resizing the window. This includes the selection fixes in SiriusMarkdown 0.7.30.
+- Switching between the transcript, browser and terminal is less likely to leave the app stuck tracking a mouse gesture.
+- Sirius Browser can now complete a drag onto a drop target on pages that use native HTML drag and drop.
 
-Once the site accepts it, choose **Save in Sirius…** or **Copy & Open Apple Passwords…**. In Apple Passwords, paste it into the matching login and save before closing the tab.
+## Find events and files
 
-## Faster Markdown and more accurate links
-
-SiriusMarkdown 0.7.29 speeds up parsing for long multilingual passages, documents with many short paragraphs and text with lots of links or formatting. When a reply streams in, punctuation after a web address stays visible. You can select and copy it separately from the link.
-
-The academic paper writer’s diagram instructions now use SiriusMarkdown Browser 0.2.21 and point to the correct folder after extraction.
-
-## Safer data conversion
-
-SwiftPython 0.7.1 prevents silent data loss when distinct dictionary keys or set entries become identical during conversion. Sirius now gets an explicit error and can keep using a healthy worker for the next request.
+- A timed-out Calendar lookup no longer requires a restart before the next read. Searches across all calendars allow more time for synced accounts to respond.
+- Spotlight filename searches now match extensions and fragments inside a name. Both **TextEdit.app** and **xtEd** can find TextEdit.
